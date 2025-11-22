@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ProductX Landing Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #f5f7fa;
+      overflow-x: hidden;
+    }
+    header {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+      animation: fadeIn 1.5s ease-in;
+    }
+    header h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2em;
+    }
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 40px 20px;
+      gap: 30px;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      padding: 20px;
+      width: 280px;
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #333;
+    }
+    .cta {
+      text-align: center;
+      padding: 60px 20px;
+      background: #fff;
+    }
+    .cta button {
+      background: #667eea;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      font-size: 1em;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+    .cta button:hover {
+      background: #5a67d8;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #eee;
+      font-size: 0.9em;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to ProductX</h1>
+    <p>Revolutionize your workflow with our intuitive platform</p>
+  </header>
+
+  <section class="features">
+    <div class="card">
+      <h3>🚀 Fast Setup</h3>
+      <p>Get started in minutes with our plug-and-play architecture.</p>
+    </div>
+    <div class="card">
+      <h3>🔒 Secure</h3>
+      <p>Enterprise-grade security baked into every layer.</p>
+    </div>
+    <div class="card">
+      <h3>📊 Analytics</h3>
+      <p>Real-time insights to help you make smarter decisions.</p>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>Ready to transform your business?</h2>
+    <button onclick="alert('Demo requested!')">Request a Demo</button>
+  </section>
+
+  <footer>
+    &copy; 2025 ProductX Inc. All rights reserved.
+  </footer>
+
+</body>
+</html>
